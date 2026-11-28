@@ -41,7 +41,7 @@ export const people = [
       "undergraduate and graduate courses in biochemistry, protein chemistry, and enzyme kinetics, and mentored graduate " +
       "students. My current research interests include protein misfolding and aggregation, particularly tau and other " +
       "amyloids relevant to neurodegenerative diseases.",
-     }
+     },
 
    {
     name: "Ilayda Engin",
