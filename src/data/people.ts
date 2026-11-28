@@ -32,15 +32,17 @@ export const people = [
     role: "Research Associate",
     image: "/images/ali_turkan.png",
     bio: 
-      "I have got my B.Sc. in Chemistry from Middle East Technical University (METU) in Ankara, Turkey, and Ph.D. in " +
-      "Biochemistry from Kansas State University, where I worked with Dr. T. E. Roche. I have more than 20 years " +
-      "experience in protein and enzyme chemistry, recombinant protein expression and purification, enzyme kinetics, " +
-      "and biochemical and molecular assays. My research experience includes both live cell assays and protein " +
-      "characterizations using techniques such as Western blotting, ELISA, spectroscopy, chromatography, HPLC-MS, " +
-      "and MALDI-TOF mass spectrometry. Throughout my academic career, I have conducted independent research, taught " +
-      "undergraduate and graduate courses in biochemistry, protein chemistry, and enzyme kinetics, and mentored graduate " +
-      "students. My current research interests include protein misfolding and aggregation, particularly tau and other " +
-      "amyloids relevant to neurodegenerative diseases.",
+      "I hold a Ph.D. in Biochemistry from Kansas State University, where I conducted my doctoral research under the " +
+      "supervision of Dr. T. E. Roche, and a B.Sc. in Chemistry from Middle East Technical University (METU), " +
+      "Ankara, Türkiye. I have over 20 years of academic and industrial research experience, with expertise in " +
+      "protein and enzyme chemistry, recombinant protein technology, enzyme kinetics, and molecular and cellular " +
+      "biology. My research background encompasses recombinant protein expression, purification, and biochemical " +
+      "characterization, as well as the development of biochemical and cell-based assays for fundamental and " +
+      "translational research. Throughout my career, I have been actively involved in multidisciplinary research, " +
+      "biotechnology product development, and graduate student mentoring. My current research focuses on " +
+      "understanding the molecular mechanisms of tau protein aggregation and identifying potential therapeutic " +
+      "strategies for Alzheimer’s disease and related tauopathies. Outside the laboratory, I enjoy traveling, " +
+      "reading, and spending time with my family.",
      },
 
    {
