@@ -28,7 +28,7 @@ export const people = [
   },
 
      {
-    name: "Ali Turkan",
+    name: "Ali Turkan, Ph.D.",
     role: "Research Associate",
     image: "/images/ali_turkan.png",
     bio: 
