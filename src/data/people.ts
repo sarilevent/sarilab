@@ -27,6 +27,21 @@ export const people = [
     ],
   },
 
+     {
+    name: "Ali Turkan",
+    role: "Research Associate",
+    image: "/images/ali_turkan.png",
+    bio: 
+      "I have got my B.Sc. in Chemistry from Middle East Technical University (METU) in Ankara, Turkey, and Ph.D. in " +
+      "Biochemistry from Kansas State University, where I worked with Dr. T. E. Roche. I have more than 20 years " +
+      "experience in protein and enzyme chemistry, recombinant protein expression and purification, enzyme kinetics, " +
+      "and biochemical and molecular assays. My research experience includes both live cell assays and protein " +
+      "characterizations using techniques such as Western blotting, ELISA, spectroscopy, chromatography, HPLC-MS, " +
+      "and MALDI-TOF mass spectrometry. Throughout my academic career, I have conducted independent research, taught " +
+      "undergraduate and graduate courses in biochemistry, protein chemistry, and enzyme kinetics, and mentored graduate " +
+      "students. My current research interests include protein misfolding and aggregation, particularly tau and other " +
+      "amyloids relevant to neurodegenerative diseases.",
+
    {
     name: "Ilayda Engin",
     role: "Ph.D. Student",
