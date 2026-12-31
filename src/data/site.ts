@@ -33,5 +33,4 @@ export const nav = [
   { href: "/news", label: "News" },
   { href: "/gallery", label: "Gallery" },
   { href: "/join", label: "Join Us" },
-  { href: "/contact", label: "Contact" },
 ];
