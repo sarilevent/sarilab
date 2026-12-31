@@ -1,0 +1,91 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+---
+
+<BaseLayout
+  title="Resources | Sari Lab"
+  description="Computational and experimental research resources at the Sari Lab."
+>
+  <PageHero title="Research Resources" />
+
+  <section class="section">
+    <div class="container narrow resource-list">
+      <section class="resource-section" aria-labelledby="computational-resources">
+        <h2 id="computational-resources">Computational Resources</h2>
+        <p>
+          Our computational infrastructure supports atomistic molecular dynamics,
+          enhanced sampling, free-energy calculations, and AI-based molecular design.
+        </p>
+        <ul>
+          <li>
+            <strong>GPU computing server:</strong> A dedicated multi-GPU server is
+            being established to support large-scale simulations and AI workflows.
+          </li>
+          <li>
+            <strong>GPU workstations:</strong> Dedicated workstations support
+            molecular modeling, simulation, data analysis, and software development.
+          </li>
+          <li>
+            <strong>Research data storage:</strong> High-capacity storage infrastructure
+            is planned for simulation trajectories and other large research datasets.
+          </li>
+          <li>
+            <strong>Institutional high-performance computing:</strong> The lab has
+            received an allocation of 1.2 million service units from the HPE-DSI
+            Supercomputer Center to support atomistic simulations of tau aggregation.
+          </li>
+        </ul>
+      </section>
+
+      <section class="resource-section" aria-labelledby="experimental-resources">
+        <h2 id="experimental-resources">Experimental Resources</h2>
+        <p>
+          Our experimental laboratory is being established to test computational
+          predictions and investigate protein aggregation through biochemical and
+          biophysical experiments.
+        </p>
+        <ul>
+          <li>
+            <strong>Multimode microplate reader (planned):</strong> Fluorescence,
+            absorbance, and luminescence measurements, including thioflavin-T
+            (ThT) assays to monitor amyloid formation.
+          </li>
+          <li>
+            <strong>Protein expression and purification:</strong> Experimental
+            workflows for the production and purification of recombinant proteins.
+          </li>
+          <li>
+            <strong>Biochemical and biophysical assays:</strong> Experimental
+            approaches for characterizing protein aggregation and testing
+            molecular interactions.
+          </li>
+        </ul>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .resource-section {
+    padding: 28px 0 34px;
+  }
+  .resource-section + .resource-section {
+    border-top: 1px solid var(--line);
+  }
+  .resource-section h2 {
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .resource-section p {
+    color: var(--muted);
+  }
+  .resource-section ul {
+    margin: 20px 0 0;
+    padding-left: 22px;
+  }
+  .resource-section li + li {
+    margin-top: 12px;
+  }
+</style>

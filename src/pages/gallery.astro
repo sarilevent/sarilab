@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import { gallery } from "../data/gallery";
+---
+
+<BaseLayout title="Gallery | Sari Lab" description="Photographs from the Sari Lab.">
+  <PageHero title="Lab Gallery" />
+
+  <section class="section">
+    <div class="container gallery-list">
+      {gallery.length === 0 ? (
+        <p class="gallery-empty">Lab photos coming soon.</p>
+      ) : (
+        gallery.map((photo) => (
+          <figure class="gallery-photo">
+            <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" />
+            <figcaption>{photo.caption}</figcaption>
+          </figure>
+        ))
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .gallery-list {
+    max-width: 900px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+  }
+  .gallery-photo {
+    margin: 0 0 40px;
+  }
+  .gallery-photo:last-child {
+    margin-bottom: 0;
+  }
+  .gallery-photo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+  }
+  .gallery-photo figcaption {
+    margin-top: 12px;
+    color: var(--muted);
+    text-align: center;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+  }
+  .gallery-empty {
+    color: var(--muted);
+  }
+</style>
