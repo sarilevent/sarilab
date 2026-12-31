@@ -29,7 +29,9 @@ export const nav = [
   { href: "/research", label: "Research" },
   { href: "/people", label: "People" },
   { href: "/publications", label: "Publications" },
+  { href: "/resources", label: "Resources" },
   { href: "/news", label: "News" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/join", label: "Join Us" },
   { href: "/contact", label: "Contact" },
 ];
