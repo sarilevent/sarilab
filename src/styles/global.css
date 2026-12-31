@@ -222,10 +222,12 @@ h3 { font-size: 1.35rem; line-height: 1.15; letter-spacing: -.02em; }
   border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;
 }
 
-@media (max-width:900px) {
-  .header-inner { flex-direction:column;align-items:flex-start;padding:18px 0 12px; }
+@media (max-width:1100px) {
+  .header-inner { flex-direction:column;align-items:flex-start;padding:18px 0 12px;gap:12px; }
   .main-nav { width:100%;overflow-x:auto;gap:18px; }
   .main-nav a { white-space:nowrap;padding:8px 0 12px; }
+}
+@media (max-width:900px) {
   .hero-grid,.section-heading,.split,.opportunity-grid,.contact-grid { grid-template-columns:1fr; }
   .hero-visual { min-height:390px; }
   .research-grid,.research-detail-grid { grid-template-columns:1fr; }
